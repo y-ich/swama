@@ -1,0 +1,22 @@
+{
+    "configurations": [
+        {
+            "type": "swift",
+            "request": "launch",
+            "args": [],
+            "cwd": "${workspaceFolder:SwamaKit}",
+            "name": "Debug swama",
+            "program": "${workspaceFolder:SwamaKit}/.build/debug/swama",
+            "preLaunchTask": "swift: Build Debug swama"
+        },
+        {
+            "type": "swift",
+            "request": "launch",
+            "args": [],
+            "cwd": "${workspaceFolder:SwamaKit}",
+            "name": "Release swama",
+            "program": "${workspaceFolder:SwamaKit}/.build/release/swama",
+            "preLaunchTask": "swift: Build Release swama"
+        }
+    ]
+}
