@@ -4,6 +4,7 @@ import PackageDescription
 let package = Package(
     name: "swama",
     platforms: [
+        .iOS(.v16),
         .macOS("14.0") // Ensure macOS version is appropriate for dependencies like MLX
     ],
     products: [
